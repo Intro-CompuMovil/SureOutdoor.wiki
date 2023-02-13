@@ -10,11 +10,11 @@ Integrante #1: Frank Hernández
 
 Biografía: terminé estudiando Sistemas por mi agrado por la computadoras desde pequeño, lo que hacían y el cómo lo hacían. Me gusta leer, programar e informarme sobre los avances tecnológicos.
 
-Integrante #2:
+Integrante #2: Daniel Niño Muñoz
 
-Foto:
+<img src="https://sat02pap005files.storage.live.com/y4mEqAgo_DiXtxm20YyGo3d4CpO3SHgMZcm1jjsyQ2mlbDX_tFeRbOFDEmgOi55orv8P-pGQrW0haDznSaA1G1SHgkBlU7hid-wRHAYzI888BHXT0tXQak0iwveSb3tct93vcR2fyX2S89OJmyV_JNvnQZlp8HyZbBrveUyuFqQKk9CsSthqZKksUl9tXd0KsYm?width=2160&height=2160&cropmode=none" width="250" height="250" />
 
-Biografía:
+Biografía: Daniel es un estudiante de ingeniería de sistemas y artes visuales en la Universidad Javeriana, donde se encuentra cursando su noveno semestre en la universidad. Dada esta combinación de carreras Daniel posee un conocimiento básico sobre el diseño el cual puede ser implementado en el área de interfaces graficas para la aplicación a desarrollar.
 
 Integrante #3:
 
