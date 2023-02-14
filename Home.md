@@ -47,3 +47,14 @@ Pantalla para programar un ejercicio grupal
 
 <img src="https://user-images.githubusercontent.com/105466144/218603520-ba57472f-139c-410f-808c-e5350a08c82c.jpg" width="300" height="700" />
 
+Pantalla para ver los lugares cercanos
+
+<img src="https://sat02pap005files.storage.live.com/y4m8JILqJM_3vSMJDutdAgj9Z5I3mRcWt5pFd9STylgxfmgaJXK2b8bpqscB4rtm_bhGiAT59N7kSBJ2C8xVJ3Qfv0DROLWYbeMuzJcr9UVgLTTWrhWfn2cla-JTp7FbnmvyQHuL-per3maDyQ2COfticUy9MGRRJRM2iw61v7uTmIjnAKSC7OuY7duVuF-zZdP?width=395&height=856&cropmode=none" width="300" height="700" />
+
+Pantalla para ver el mapa de lugares
+
+<img src="https://sat02pap005files.storage.live.com/y4miJAXUi3kvwQrUpf08AQ8-TieOaQQQULQfv5L3siYFajn0a6VPQrJVcLw3BBwaVk3N1uma21mC6ojconW1Mwy5qf3WovPT7av5NunH2wV-eRxv67FvdVvf8UjcuK2w_X3-C7Qsdl8zkn87sWJh0Ro5AM1mw5Tc6iUITJubfcY5VGjFgqPaU054mCIGrSk23Pj?width=395&height=856&cropmode=none" width="300" height="700" />
+
+Pantalla para la ruta al lugar mas cercano
+
+<img src="https://sat02pap005files.storage.live.com/y4mEGOWkc9eqq-0-kq6KMiBp7TUIBqM3-PyC2c-2nohrKf0foCR1e1GZ0IxURigmbZdHN0rJGLLhLDdCRZkM61FZOsnarTOOi7aivlAbHELhb0zt1dzNmptD2sLT0KEZ6wRGvZ6ri5KKO6mlZ6tQOkqSkmR5ZwKF9TQ3-MaEO64cOmCMzaS9DCQqhLMdpHRx3JL?width=395&height=856&cropmode=none" width="300" height="700" />
