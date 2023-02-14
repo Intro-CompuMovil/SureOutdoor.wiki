@@ -6,7 +6,7 @@ Nombre del proyecto: SureOutdoor
 
 Integrante #1: Frank Hernández
 
-![photo_2023-02-12_15-08-41](https://user-images.githubusercontent.com/105466144/218334534-8cd8b2f0-ff22-44dd-8052-b619c2d981cc.jpg)
+<img src="https://user-images.githubusercontent.com/105466144/218334534-8cd8b2f0-ff22-44dd-8052-b619c2d981cc.jpg" width="250" height="350" />
 
 Biografía: terminé estudiando Sistemas por mi agrado por la computadoras desde pequeño, lo que hacían y el cómo lo hacían. Me gusta leer, programar e informarme sobre los avances tecnológicos.
 
@@ -34,3 +34,16 @@ Archivos entregables:
 
 
 -Pantallas principales de la aplicación: 
+
+Pantalla Principal
+
+<img src="https://user-images.githubusercontent.com/105466144/218603410-5e675c65-bd04-4b18-a258-4db0c2f851ec.jpg" width="300" height="700" />
+
+Pantalla de configuración del perfil
+
+<img src="https://user-images.githubusercontent.com/105466144/218603489-fba300d9-90c5-420f-9af0-971bd59349fc.jpg" width="300" height="700" />
+
+Pantalla para programar un ejercicio grupal
+
+<img src="https://user-images.githubusercontent.com/105466144/218603520-ba57472f-139c-410f-808c-e5350a08c82c.jpg" width="300" height="700" />
+
