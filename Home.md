@@ -18,7 +18,7 @@ Biografía: Daniel es un estudiante de ingeniería de sistemas y artes visuales 
 
 Integrante #3: Johan Nicolás Moyano
 
-<img src = "https://avatars.githubusercontent.com/u/104536023?s=400&u=1f8ad27fd701ae197c2438304feb67f8af5cc5d8&v=4" width = "350" height = "350" />
+<img src = "https://avatars.githubusercontent.com/u/104536023?s=400&u=1f8ad27fd701ae197c2438304feb67f8af5cc5d8&v=4" width = "250" height = "250" />
 
 Biografía: Inicialmente ingrese a Ingeniería Civil, pero me cambie debido a que me gusto mas la programación, mis pasatiempos son leer y escuchar música. 
 
