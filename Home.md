@@ -16,11 +16,13 @@ Integrante #2: Daniel Niño Muñoz
 
 Biografía: Daniel es un estudiante de ingeniería de sistemas y artes visuales en la Universidad Javeriana, donde se encuentra cursando su noveno semestre en la universidad. Dada esta combinación de carreras Daniel posee un conocimiento básico sobre el diseño el cual puede ser implementado en el área de interfaces graficas para la aplicación a desarrollar.
 
-Integrante #3:
+Integrante #3: Johan Nicolás Moyano
 
 Foto:
 
-Biografía:
+![](https://avatars.githubusercontent.com/u/104536023?s=400&u=1f8ad27fd701ae197c2438304feb67f8af5cc5d8&v=4)
+
+Biografía: Inicialmente ingrese a Ingeniería Civil, pero me cambie debido a que me gusto mas la programación, mis pasatiempos son leer y escuchar música. 
 
 Archivos entregables:
 
